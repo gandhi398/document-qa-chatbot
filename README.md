@@ -2,7 +2,6 @@
 
 A RAG (Retrieval-Augmented Generation) chatbot that answers questions only from the documents you upload. Built with Node.js, FAISS and Google Gemini.
 
-
 ## Features
 - Upload PDF, DOCX or TXT files (drag and drop supported)
 - Pick which document to ask about, and switch between uploaded files
